@@ -1,13 +1,3 @@
----
-pretty_name: CS541 Fall 2026 CPR Challenge
-license: other
-license_name: cs541-coursework-only
-license_link: LICENSE.md
-task_categories:
-- video-classification
-viewer: false
----
-
 # CS541 Fall 2026 class challenge: CPR error detection
 
 ## The task
